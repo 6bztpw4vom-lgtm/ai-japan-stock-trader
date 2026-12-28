@@ -1,0 +1,1 @@
+# ai-japan-stock-trader
